@@ -28,4 +28,3 @@ mkdir -p /output && python3 main.py && cat /output/entry.txt
 ```
 
 Licensed under MIT; see `LICENSE`.
-
